@@ -1,0 +1,239 @@
+.lockup-title {
+  margin: 0;
+  font-size: inherit;
+  font-weight: 700;
+  line-height: 0.8;
+}
+
+.words {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 0.34em;
+  white-space: nowrap;
+}
+
+.word {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.018em;
+}
+
+.letter {
+  position: relative;
+  display: inline-block;
+  line-height: 0.8;
+}
+
+.glyph-wrap {
+  position: relative;
+  z-index: 2;
+  display: block;
+  filter:
+    drop-shadow(0 0.018em 0 rgba(255, 244, 220, 0.22))
+    drop-shadow(0 0.055em 0.012em rgba(0, 0, 0, 0.9))
+    drop-shadow(0 0.12em 0.18em rgba(0, 0, 0, 0.45));
+}
+
+.glyph,
+.glyph-shadow {
+  display: block;
+  font-weight: 700;
+  font-size: 1em;
+  line-height: 0.8;
+  letter-spacing: 0;
+}
+
+.glyph {
+  position: relative;
+  z-index: 1;
+  background-image: var(--metal-brass);
+  background-size: 100% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.glyph-shadow {
+  position: absolute;
+  inset: 0;
+  transform: translate(0.006em, 0.045em);
+  color: #140e08;
+  z-index: 0;
+}
+
+.metal-brass {
+  --metal: var(--metal-brass);
+}
+
+.metal-steel {
+  --metal: var(--metal-steel);
+}
+
+.metal-steel .glyph-shadow {
+  color: #101318;
+}
+
+.metal-pewter {
+  --metal: var(--metal-pewter);
+}
+
+.metal-brass .glyph,
+.metal-steel .glyph,
+.metal-pewter .glyph {
+  background-image: var(--metal);
+}
+
+.letter-glow {
+  position: absolute;
+  left: 18%;
+  right: 8%;
+  top: 30%;
+  bottom: 24%;
+  z-index: 0;
+  background: radial-gradient(circle, rgba(5, 151, 211, 0.28), transparent 68%);
+  filter: blur(8px);
+  pointer-events: none;
+}
+
+.bar-mask {
+  position: absolute;
+  z-index: 3;
+  left: 24%;
+  width: 66%;
+  top: 46.5%;
+  height: 0.085em;
+  border-radius: 1px;
+  background: #07101a;
+  box-shadow: 0 0 0.08em 0.02em #07101a;
+  pointer-events: none;
+}
+
+.rivets {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  top: 16%;
+  height: 68%;
+  width: 0.08em;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  pointer-events: none;
+}
+
+.rivet {
+  width: 0.052em;
+  height: 0.052em;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fff8e4, #c6a15b 42%, #4a3514 78%);
+  box-shadow:
+    0 0.01em 0.02em rgba(0, 0, 0, 0.85),
+    inset 0 -0.01em 0.01em rgba(0, 0, 0, 0.45);
+}
+
+.year-row {
+  width: min(78%, 16em);
+  margin: 0.42em auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.18em;
+}
+
+.rule {
+  position: relative;
+  flex: 1;
+  height: 1px;
+}
+
+.rule-left {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(214, 176, 96, 0.15) 8%,
+    #e7c77a 72%,
+    #f8e7b8
+  );
+  box-shadow: 0 0 8px rgba(214, 176, 96, 0.28);
+}
+
+.rule-right {
+  background: linear-gradient(
+    90deg,
+    #f8e7b8,
+    #e7c77a 28%,
+    rgba(214, 176, 96, 0.15) 92%,
+    transparent
+  );
+  box-shadow: 0 0 8px rgba(214, 176, 96, 0.28);
+}
+
+.node {
+  position: absolute;
+  top: 50%;
+  width: 0.042em;
+  height: 0.042em;
+  background: #f3e2b0;
+  box-shadow: 0 0 8px rgba(243, 214, 150, 0.95);
+}
+
+.rule-left .node-outer {
+  left: 8%;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.rule-right .node-outer {
+  right: 8%;
+  border-radius: 50%;
+  transform: translate(50%, -50%);
+}
+
+.rule-left .node-inner,
+.rule-right .node-inner {
+  width: 0.05em;
+  height: 0.05em;
+  border-radius: 1px;
+  background: linear-gradient(135deg, #fff6dd, #b89045);
+}
+
+.rule-left .node-inner {
+  right: 0;
+  transform: translate(50%, -50%) rotate(45deg);
+}
+
+.rule-right .node-inner {
+  left: 0;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.year-num {
+  font-size: 0.29em;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.58em;
+  margin-right: -0.58em;
+  background-image: linear-gradient(180deg, #fff8e6 0%, #f0d48a 28%, #a67c3a 62%, #f4e1b0 100%);
+  background-size: 220% 100%;
+  background-position: 0% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 10px rgba(214, 168, 74, 0.28));
+}
+
+@media (max-width: 720px) {
+  .year-row {
+    width: min(92%, 18em);
+    margin-top: 0.5em;
+  }
+
+  .words {
+    gap: 0.22em;
+  }
+}

@@ -1,0 +1,26 @@
+.hero {
+  position: relative;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  padding: 7vh 3vw 8vh;
+  background:
+    radial-gradient(ellipse 72% 52% at 50% 46%, rgba(18, 34, 54, 0.55), transparent 62%),
+    radial-gradient(ellipse 36% 28% at 78% 78%, rgba(72, 52, 18, 0.08), transparent 70%),
+    linear-gradient(180deg, #081018 0%, #04070d 42%, #020308 100%);
+}
+
+.hero-stage {
+  position: relative;
+  z-index: 1;
+  width: min(94vw, 1680px);
+  container-type: inline-size;
+  font-size: clamp(1.15rem, 6.15vw, 8.6rem);
+}
+
+@supports (font-size: 1cqi) {
+  .hero-stage {
+    font-size: clamp(1.15rem, 8.15cqi, 8.6rem);
+  }
+}

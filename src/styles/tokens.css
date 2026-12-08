@@ -1,0 +1,44 @@
+:root {
+  --ink: #03050a;
+  --navy: #07101a;
+  --brass-highlight: #fff6df;
+  --brass: #e0be74;
+  --brass-deep: #6e501c;
+  --blue: #0597d3;
+  --blue-bright: #b9ecff;
+  --metal-brass: linear-gradient(
+    185deg,
+    #fff8e8 0%,
+    #f3d9a0 9%,
+    #b07d38 28%,
+    #f8e7bc 42%,
+    #fffdf8 48.5%,
+    #fff4d2 51%,
+    #7c5b24 60%,
+    #e4c27a 76%,
+    #5c4316 91%,
+    #d4b06a 100%
+  );
+  --metal-steel: linear-gradient(
+    185deg,
+    #f7f5f1 0%,
+    #d4cfc6 12%,
+    #8f8980 34%,
+    #f4f1eb 46%,
+    #ffffff 50%,
+    #6e6962 61%,
+    #c4beb4 78%,
+    #7d7870 100%
+  );
+  --metal-pewter: linear-gradient(
+    185deg,
+    #f6f1e6 0%,
+    #d9cdb8 14%,
+    #8f8270 36%,
+    #f3ecdf 47%,
+    #fffaf2 50.5%,
+    #6f6558 62%,
+    #cbbba2 78%,
+    #75685a 100%
+  );
+}
